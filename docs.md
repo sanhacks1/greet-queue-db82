@@ -1,1 +1,1 @@
-Run greet.sh to se the greeting.
+Run greet.sh to see the greeting.
